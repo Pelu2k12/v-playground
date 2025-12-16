@@ -1,0 +1,76 @@
+    img {
+        width: 200px;
+        display: block;
+        margin: 0 auto;
+        padding-top: 10px;
+        margin-bottom: 30px;
+      }
+
+    body {
+        background-color: rgb(218, 205, 184);
+      }
+
+    h1 {
+        font-size: 30px;
+        width: 450px;
+        text-align: center;
+        margin: 0 auto;
+        margin-bottom: 100px;
+        color: #141c3a;
+      }
+
+    #reward-button {
+        width: 250px;
+        height: 50px;
+        border: none;
+        font-size: 20px;
+        background-color: #141c3a;
+        color: white;
+        display: block;
+        margin: 0 auto;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-bottom: 5px;
+        font-family: "Nunito";
+      }
+
+    #reward {
+        font-size: 30px;
+        width: 450px;
+        text-align: center;
+        margin: 0 auto;
+        margin-bottom: 100px;
+        color: #141c3a;
+      }
+
+    h5 {
+        font-size: 24px;
+        width: 350px;
+        text-align: center;
+        margin: 0 auto;
+        margin-bottom: 10px;
+        color: #141c3a;
+      }
+          h6 {
+        font-size: 15px;
+        width: 350px;
+        text-align: center;
+        margin: 0 auto;
+        margin-bottom: 100px;
+        color: #141c3a;
+      }
+
+    #reset-button {
+        width: 150px;
+        height: 30px;
+        border: none;
+        font-size: 20px;
+        background-color: #530707;
+        color: white;
+        display: block;
+        margin: 0 auto;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-bottom: 5px;
+        font-family: "Nunito";
+      }
